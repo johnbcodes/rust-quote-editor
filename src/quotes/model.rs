@@ -31,7 +31,7 @@ pub struct Quote {
 impl From<&NewQuoteForm> for Quote {
     fn from(value: &NewQuoteForm) -> Self {
         Quote {
-            id: Ulid::new().to_string(),
+            id: Ulid::generate().to_string(),
             name: value.name.clone(),
             created_at: OffsetDateTime::now_utc(),
             updated_at: OffsetDateTime::now_utc(),

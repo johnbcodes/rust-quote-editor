@@ -34,7 +34,7 @@ impl From<&NewLineItemDateForm> for LineItemDate {
     fn from(value: &NewLineItemDateForm) -> Self {
         let date = parse_date(&value.date);
         LineItemDate {
-            id: Ulid::new().to_string(),
+            id: Ulid::generate().to_string(),
             quote_id: value.quote_id.clone(),
             date,
             created_at: OffsetDateTime::now_utc(),

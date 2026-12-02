@@ -52,7 +52,7 @@ impl From<&NewLineItemForm> for LineItem {
             Some(description)
         };
         LineItem {
-            id: Ulid::new().to_string(),
+            id: Ulid::generate().to_string(),
             line_item_date_id: value.line_item_date_id.clone(),
             name: value.name.clone(),
             description,

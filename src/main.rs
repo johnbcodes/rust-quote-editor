@@ -25,7 +25,7 @@ use rocket::{Build, Rocket, fairing::AdHoc};
 use rocket_sync_db_pools::database;
 
 #[database("demo")]
-struct Db(SqliteConnection);
+pub struct Db(SqliteConnection);
 
 pub(crate) type Result<T = ()> = std::result::Result<T, error::AppError>;
 
