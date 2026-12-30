@@ -9,11 +9,11 @@
     "htmx.org": "2.0",
     "hyperscript.org": "^0.9",
     "tailwindcss": "^4.3.2",
-    "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001",
-    "vite-plus": "1.8.0"
+    "vite": "npm:@voidzero-dev/vite-plus-core@latest",
+    "vite-plus": "latest"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001"
+    "vite": "npm:@voidzero-dev/vite-plus-core@latest"
   },
   "engines": {
     "node": "24.x"
