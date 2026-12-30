@@ -62,7 +62,7 @@ Additionally, there were some other features that haven't been replicated yet:
 
 * Create volume with `docker volume create db-data`
 * Build with `docker build -t rust-quote-editor .`
-* Run with `docker run -itd -p 8080:8080 -v db-data:/data rust-quote-editor`
+* Run with `docker run -itd -p 8000:8000 -v db-data:/data rust-quote-editor`
 
 #### Docker Compose
 

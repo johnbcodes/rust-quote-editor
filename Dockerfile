@@ -40,7 +40,7 @@ FROM debug AS dev
 
 ENV ROCKET_PROFILE=docker
 
-EXPOSE 8080
+EXPOSE 8000
 
 ENTRYPOINT ["demo"]
 
@@ -67,6 +67,6 @@ COPY --from=release /usr/local/cargo/bin/demo .
 
 ENV ROCKET_PROFILE=docker
 
-EXPOSE 8080
+EXPOSE 8000
 
 ENTRYPOINT ["/demo"]
