@@ -3,7 +3,7 @@
 FROM rust:latest AS base
 
 ENV VP_HOME=/root/.vite-plus \
-    VP_VERSION=0.2.6 \
+    VP_VERSION=latest \
     PATH=/root/.vite-plus/bin:$PATH
 
 RUN curl -fsSL https://vite.plus | bash
